@@ -2,7 +2,7 @@
   </head>
   <body>
     <div class="container">
-# Hi 👋, I'm Hassan Ali
+👋, I'm Hassan
 
 ###  ML Engineer | MLOps | Cloud & Infrastructure | Full-Stack AI Systems
 
