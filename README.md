@@ -4,7 +4,7 @@
     <div class="container">
 # Hi 👋, I'm Hassan Ali
 
-###  Machine Learning Engineer | Deep Learning | Computer Vision 
+###  ML Engineer | MLOps | Cloud & Infrastructure | Full-Stack AI Systems
 
 ---
 
