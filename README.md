@@ -204,24 +204,17 @@
 
 <h3 align="left">🔥 My Stats :</h3>
 
-<table align="center" border="0">
-  <tr>
-    <td align="center" valign="top">
-      <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img height="170px" src="https://github-readme-stats-murex-five-49.vercel.app/api?username=Rival5555&layout=compact&theme=radical&show_icons=true" alt="Rival5555's GitHub Stats" />
-      </a>
-    </td>
-    <td align="center" valign="top">
-      <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img height="170px" src="https://github-readme-stats-murex-five-49.vercel.app/api/top-langs/?username=Rival5555&layout=compact&theme=radical&langs_count=10&hide=html,javascript,css,freemarker" alt="Top Languages" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Rival5555&theme=radical" alt="Rival5555's streak" />
-</p>
+<img height="170" src="https://github-readme-stats-murex-five-49.vercel.app/api?username=Rival5555&layout=compact&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00f5a0&text_color=c9d1d9&icon_color=00d9f5" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats-murex-five-49.vercel.app/api/top-langs/?username=Rival5555&layout=compact&langs_count=10&hide=html,javascript,css,freemarker&hide_border=true&bg_color=0d1117&title_color=00f5a0&text_color=c9d1d9" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Rival5555&background=0d1117&ring=00f5a0&fire=00d9f5&currStreakLabel=00f5a0&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d&hide_border=true" alt="GitHub streak" />
+
+</div>
+
 
 ---
 
