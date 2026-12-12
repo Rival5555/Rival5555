@@ -1,23 +1,20 @@
 # Settings: https://github.com/pedrocatalao/github-cool-readme#settings
 user: Rival5555
-show: [languages, contributions, weekly, about]
+show: [about, languages, summary, streaks]
 count:
   private: true
   orgs: true
 look:
-  style: classic
-  color: github
+  style: floating
+  color: amber
   background: none
 cards:
   about:
-    headline: "Training *Computer Vision* models and shipping them through scalable *MLOps pipelines*."
+    headline: "Hi, I'm Hassan."
     lines:
-      - "Training *Computer Vision* models and shipping them through scalable *MLOps pipelines*."
+      - "Working on *Computer Vision* models and *end-to-end deployment pipelines*."
       - "Shipping full-stack AI systems with *PyTorch*, *FastAPI*, *Docker*, and *AWS*."
-      - "-"
-      - "-"
-      - "-"
-      - "-"
-      - "-"
-      - "-"
-      - "-"
+    facts:
+      "Diving into": "*Computer Vision* & *Databases*"
+      "Based in": "Pakistan"
+      "Reach me": "hassanali93r@gmail.com"
