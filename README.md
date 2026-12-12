@@ -206,8 +206,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-murex-five-49.vercel.app/api?username=Rival5555&layout=compact&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00f5a0&text_color=c9d1d9&icon_color=00d9f5" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats-murex-five-49.vercel.app/api/top-langs/?username=Rival5555&layout=compact&langs_count=10&hide=html,javascript,css,freemarker&hide_border=true&bg_color=0d1117&title_color=00f5a0&text_color=c9d1d9" alt="Top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Rival5555&layout=compact&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00f5a0&text_color=c9d1d9&icon_color=00d9f5" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rival5555&layout=compact&langs_count=10&hide=html,javascript,css,freemarker&hide_border=true&bg_color=0d1117&title_color=00f5a0&text_color=c9d1d9" alt="Top languages" />
 
 <br/>
 
