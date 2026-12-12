@@ -11,3 +11,10 @@ look:
 cards:
   about:
     headline: "Hi, I'm *Hassan*"
+    lines:
+      - "Working on *Computer Vision* models and *end-to-end deployment pipelines*."
+      - "Shipping full-stack AI systems with *PyTorch*, *FastAPI*, *Docker*, and *AWS*."
+    facts:
+      - "Diving into: *Computer Vision* & *Databases*"
+      - "Based in: Pakistan"
+      - "Reach me: hassanali93r@gmail.com"
