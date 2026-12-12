@@ -1,0 +1,23 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: Rival5555
+show: [languages, contributions, weekly, about]
+count:
+  private: true
+  orgs: true
+look:
+  style: classic
+  color: github
+  background: none
+cards:
+  about:
+    headline: "Training *Computer Vision* models and shipping them through scalable *MLOps pipelines*."
+    lines:
+      - "Training *Computer Vision* models and shipping them through scalable *MLOps pipelines*."
+      - "Shipping full-stack AI systems with *PyTorch*, *FastAPI*, *Docker*, and *AWS*."
+      - "-"
+      - "-"
+      - "-"
+      - "-"
+      - "-"
+      - "-"
+      - "-"
