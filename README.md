@@ -1,12 +1,4 @@
 
-  </head>
-  <body>
-    <div class="container">
-
-
-###  ML Engineer | MLOps | Cloud & Infrastructure | Full-Stack AI Systems
-
----
 <!-- cool-readme:start -->
 <!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
 <p align="center">
