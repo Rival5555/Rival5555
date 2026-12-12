@@ -7,18 +7,30 @@
 ###  ML Engineer | MLOps | Cloud & Infrastructure | Full-Stack AI Systems
 
 ---
+<!-- cool-readme:start -->
+<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/about-dark.svg">
+  <img src="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/about-light.svg" width="400" alt="About">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/contributions-light.svg" width="400" alt="Notable contributions">
+</picture>
+</p>
+<!-- cool-readme:end -->
 
-🔭 Currently working on **End-to-End ML Deployment Pipelines with FastAPI & AWS SageMaker**
-
-🌱 Currently learning **MLOps, Kubernetes, and Advanced Deep Learning with PyTorch & TensorFlow**
-
-👯 Looking to collaborate on **AI/ML Projects, Model Deployment & Open Source MLOps Tools**
-
-🧠 Ask me about **MLOps, FastAPI, AWS SageMaker, Docker, Data Preprocessing, Deep Neural Networks & NLP**
-
-⚡ Fun fact: **I believe a great AI model is only 50% of the work — deploying it reliably is the other 50%**
-
-📫 How to reach me: **hassanali93r@gmail.com**
  </div>
 
 ---
@@ -259,8 +271,10 @@
 
 
 
-<!-- cool-readme:start -->
+
+
 <!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+<!--
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/languages-dark.svg">
@@ -281,4 +295,5 @@
   <img src="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/about-light.svg" width="400" alt="About">
 </picture>
 </p>
-<!-- cool-readme:end -->
+-- cool-readme:end --!>
+-->
