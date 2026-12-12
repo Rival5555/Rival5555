@@ -1,13 +1,13 @@
 # Settings: https://github.com/pedrocatalao/github-cool-readme#settings
 user: Rival5555
-show: [about, languages, summary, streaks]
+show: [about, summary, streaks, languages, weekly]
 count:
   private: true
   orgs: true
 look:
   style: classic
-  color: cyber
-  background: 0b0614
+  color: github
+  background: none
 cards:
   about:
     headline: "Hi, I'm *Hassan*"
