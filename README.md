@@ -21,12 +21,12 @@
 </p>
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/weekly-dark.svg">
-  <img src="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/summary-light.svg" width="400" alt="GitHub stats">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/contributions-dark.svg">
-  <img src="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/contributions-light.svg" width="400" alt="Notable contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/streaks-dark.svg">
+  <img src="https://raw.githubusercontent.com/Rival5555/Rival5555/cards/streaks-light.svg" width="400" alt="Streaks">
 </picture>
 </p>
 <!-- cool-readme:end -->
