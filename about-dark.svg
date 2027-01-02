@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="219" viewBox="0 0 400 195" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">About</title>
+<desc id="desc">Hi, I&#39;m Hassan Working on Computer Vision models and end-to-end deployment pipelines. Shipping full-stack AI systems with PyTorch, FastAPI, Docker, and AWS. Open to collaborating on AI/ML projects and open-source MLOps tools. Currently: Computer Vision &#38; Databases Based in: Pakistan Reach me: hassanali93r@gmail.com</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+  .label { font-size: 14px; }
+  .value { font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .small { font-size: 12px; }
+  .col { font-size: 11px; fill: #7d8590; letter-spacing: 0.04em; }
+  .secondary { fill: #9198a1; }
+  .muted { fill: #7d8590; }
+  .icon { fill: #9198a1; }
+  .fade { animation: fade 0.45s ease-out both; }
+  .grow { transform-box: fill-box; transform-origin: left center; animation: grow 0.9s cubic-bezier(.2,.7,.2,1) 0.15s both; }
+  .ring { animation: ring 1.2s cubic-bezier(.2,.7,.2,1) 0.2s both; }
+  .pop { transform-box: fill-box; transform-origin: center; animation: pop 0.4s ease-out 0.5s both; }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } }
+  @keyframes grow { from { transform: scaleX(0); } }
+  @keyframes pop { from { opacity: 0; transform: scale(0.6); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  .scroll { animation: scroll 11.6s ease-in-out infinite; }
+  @keyframes scroll { 0%, 25.86% { transform: translateY(0); } 67.24% { transform: translateY(-66px); } 93.1% { opacity: 1; } 100% { opacity: 0; transform: translateY(-66px); } }
+  .again { opacity: 0; animation: again 11.6s ease-in-out infinite; }
+  @keyframes again { 0%, 93.1% { opacity: 0; } 100% { opacity: 1; } }
+  .fact { opacity: 0; animation: fact 12.899999999999999s linear infinite backwards; }
+  @keyframes fact { 0% { opacity: 0; } 3.1%, 30.23% { opacity: 1; } 33.33%, 100% { opacity: 0; } }
+</style>
+<rect x="0.5" y="0.5" width="399" height="194" rx="6" fill="none" stroke="none"/>
+<text x="20" y="28" class="col">ABOUT</text>
+<g transform="translate(20 66)"><g class="fade" style="animation-delay: 200ms"><text style="font-size: 22px; font-weight: 700;">Hi, I&#39;m <tspan fill="#4493f8">Hassan</tspan></text></g></g>
+<clipPath id="about"><rect x="0" y="78" width="400" height="66"/></clipPath><g clip-path="url(#about)"><g class="scroll">
+<g transform="translate(20 94)"><g class="fade" style="animation-delay: 290ms"><text class="label secondary">Working on <tspan fill="#4493f8">Computer Vision</tspan> models and <tspan fill="#4493f8">end-to-end</tspan></text></g></g>
+<g transform="translate(20 116)"><g class="fade" style="animation-delay: 380ms"><text class="label secondary"><tspan fill="#4493f8">deployment pipelines</tspan>.</text></g></g>
+<g transform="translate(20 138)"><g class="fade" style="animation-delay: 470ms"><text class="label secondary">Shipping full-stack AI systems with <tspan fill="#4493f8">PyTorch</tspan>, <tspan fill="#4493f8">FastAPI</tspan>,</text></g></g>
+<g transform="translate(20 160)"><g class="fade" style="animation-delay: 560ms"><text class="label secondary"><tspan fill="#4493f8">Docker</tspan>, and <tspan fill="#4493f8">AWS</tspan>.</text></g></g>
+<g transform="translate(20 182)"><g class="fade" style="animation-delay: 560ms"><text class="label secondary">Open to collaborating on <tspan fill="#4493f8">AI/ML projects</tspan> and</text></g></g>
+<g transform="translate(20 204)"><g class="fade" style="animation-delay: 560ms"><text class="label secondary"><tspan fill="#4493f8">open-source MLOps</tspan> tools.</text></g></g>
+</g><g class="again">
+<g transform="translate(20 94)"><text class="label secondary">Working on <tspan fill="#4493f8">Computer Vision</tspan> models and <tspan fill="#4493f8">end-to-end</tspan></text></g>
+<g transform="translate(20 116)"><text class="label secondary"><tspan fill="#4493f8">deployment pipelines</tspan>.</text></g>
+<g transform="translate(20 138)"><text class="label secondary">Shipping full-stack AI systems with <tspan fill="#4493f8">PyTorch</tspan>, <tspan fill="#4493f8">FastAPI</tspan>,</text></g>
+</g></g>
+<g class="fact" style="animation-delay: 0.00s"><g transform="translate(20 160)"><g class="fade" style="animation-delay: 560ms"><text class="col">CURRENTLY</text><text x="81" class="label"><tspan fill="#4493f8">Computer Vision</tspan> &#38; <tspan fill="#4493f8">Databases</tspan></text></g></g></g>
+<g class="fact" style="animation-delay: 4.30s"><g transform="translate(20 160)"><g class="fade" style="animation-delay: 560ms"><text class="col">BASED IN</text><text x="81" class="label">Pakistan</text></g></g></g>
+<g class="fact" style="animation-delay: 8.60s"><g transform="translate(20 160)"><g class="fade" style="animation-delay: 560ms"><text class="col">REACH ME</text><text x="81" class="label">hassanali93r@gmail.com</text></g></g></g>
+</svg>
